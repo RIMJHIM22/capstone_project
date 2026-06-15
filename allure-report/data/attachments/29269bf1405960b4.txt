@@ -1,0 +1,6 @@
+User Logged In Successfully
+Current URL:
+https://parabank.parasoft.com/parabank/openaccount.htm
+Page Title:
+ParaBank | Open Account
+Savings Account Created Successfully

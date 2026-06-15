@@ -1,0 +1,3 @@
+Customer ID: 12212
+Response Time: 804 ms
+Response Time Validation Passed
